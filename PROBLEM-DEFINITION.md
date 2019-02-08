@@ -50,18 +50,12 @@ Case Study
 4  Users           : Civil engineers
 
 
-Questions|This Question helps the designer 
-....|....
-1 How will this robo be used?|identify clients objective
-2 how much can the machine cost?|
-3 Where is the machine used?|
-4 What are the other additional features expected?|
-1 what is the maximum weight the machine can weigh?|identify constraints
-2 what should be the dimensions of machine ?|
-3 what should be the cost of machine?|
-4 How many hours should it work in one charge?|
-1 should it be more interactive with user?|   Establish Functions
-2 should it pour concrete after keeping brick?|
+sl no:|Questions|This Question helps the designer
+-|-|-
+
+
+
+
 
 Brainstorming and basic literature survey helps design team to understand the problem and helps to arrive at defining problem statement
 Following was the information obtained through basic research and customer reaction
