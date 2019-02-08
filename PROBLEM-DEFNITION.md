@@ -10,14 +10,19 @@ Questions asked to Clients for arriving at objectives,constraints and functions
 sl no:|Questions|Answers|This Question helps the designer
 -|-|-|-
 1|How will this robo be used?|Helps in building mini castle|
-2|Where is the machine used?|it can be used in building mini castles| clients objective
-3|What are the other additional features expected?|it should be able to rotate 360 degree|
-1|what is the maximum weight the machine can weigh?|it can weigh upto 5 kg|
-2|what should be the dimensions of machine ?|30cmX30cmX30cm| constraints
+2|Whether the machine is portable or not?|yes it is portable| 
+3|Whether the machine is precised or not?|yes it is precised|clients objective
+4|Stability of the robo|it should be stable|
+5|is it user friendly or not?|yes it is user friendly|
+1|what is the maximum weight the machine can weigh and maximum weight of block?|it can weigh upto 5 kg and block up to 150 gm|
+2|what should be the dimensions of machine and block ?|machines dimensions are 30cmX30cmX30cm,block dimensions are 5X5X5 cm| constraints
 3|what should be the maximum cost of machine?|it should not exceed Rs. 4000.00|
 4|How many hours should it work in one charge?|it should work minimum of 3 hrs|
-1|should it be more interactive with user?| Yes | Establish Functions
-2|what should be the maximum height of the castle built by robo|it can build upto 3 stories|
+1|what are the additional features?|it can rotate 360 degree| 
+2|what should be the maximum height of the castle built by robo|it can build upto 3 stores|
+3|Automatic or semi-automatic|semi-automatic|Establish Functions
+4|indication after the completion of building castle|yes it indicates with beep and light|
+5|can it build different types of wall patterns|yes it can|
 
 Brainstorming and basic literature survey helps design team to understand the problem and helps to arrive at defining problem statement                                                              
 Following was the information obtained through basic research and customer reaction
@@ -32,10 +37,11 @@ si no:|Observation and from Lit.Survey|Requirements
 
                                      LIST OF DESIGN OBJECTIVES
 
-1.It should be easy to carry and light weight as much as possible                                    
-2.It should not harm the users.                    
-3.It should be affordable.                                 
-4.machine must be able to work in all type of Surface
+1.It is be easy to carry and light weight as much as possible                                    
+2.It is portable.                    
+3.the machine is precised.                                 
+4.machine builds mini castle.
+5.the machine is stable.
 
                           PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 Priority among various objectives is set through a technique called pair-wise comparison chart (PCC).
@@ -62,24 +68,24 @@ Based on the information gathered though interaction with client,initial survey 
                             PROBLEM VERSION 1.1
 design a castle building robot which makes a mini castle of cardboard box(rectangular box)
 works on smooth and rugged surface,builds castle with precision and accuracy in building the 
-castle and is portable.
+castle and is portable and it is user friendly.
 
                              
                         The Identify constraints
 1.	The size of the robot should be around 30X30X30 cm.
-2.	The machine should sustain a weight of around 100g of the block.
-3.	The cost of the robot should be around 4000 Rupees.
-4.	Use only the materials provided.
+2.	The machine should weight around 5kg and the block should weight around 150gm.
+3.	The cost of the  robot should be around 4000 Rupees.
+4.      The dimensions of the block 5X5X5 cm
+5.      The patterns that can built by the robo are 'L'shape.straight line
 
                            PROBLEM VERSION 1.2
-Design a castle building robot which makes a mini castle and works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle and portable. The size of robot should be 25X25X25cm and should sustain a weight of around 150g. It should use only the materials provided.
+Design a castle building robot which makes a mini castle and works on smooth and rugged surface, builds a castle with precision and accuracy in building a castle and portable. The size of robot should be 30X30X30cm and should sustain a weight of around 150g. It should use only the materials provided.
 Establish functions
-1.	The machine should detect the blocks of a particular geometric shape(i.e) cubes,cups.
-2.	semi-automatic.
-3.	machine should have 360 degree rotation.
-4.	Build a two storied castle or more.
-5.	Indication on completion of castle with beep.
-6.	It should be compatible to make castle of different patters.
+1.	semi-automatic.
+2.	machine should have 360 degree rotation.
+3.	Build a three storied castle or more.
+4.	Indication on completion of castle with beep and light.
+5.	It should be compatible to make castle of different patterns.
 
  
                                          Problems definition version 1.3
