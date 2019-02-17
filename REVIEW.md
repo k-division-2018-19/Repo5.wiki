@@ -1,3 +1,13 @@
  PROBLEM DEFINITION
  
-Our objective make castle building robo with considering the constraints it should not cross the budget Rs.4000\- and it should work for at least 3 hours 
+Our objective make castle building robo with considering the constraints it should not cross the budget Rs.4000\- and it should work for at least 3 hours and the castle building robo should not weight more than 5kg and the cardboard block should not weight more than 150gm. 
+       The main functions offered by the castle building robo
+* It can rotate in 360
+* It can build up to 3 stores
+* After the completion of building castle it indicates with beep 
+* It can build different types of wall patterns such as 'L' shape and '|' shape.
+
+       BLACK BOX MODEL
+Si no:|Inputs|Outputs
+-|-|-
+1.
