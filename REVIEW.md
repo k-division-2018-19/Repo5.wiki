@@ -16,8 +16,8 @@ Si no:|Inputs|Outputs
 
 ![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52536836_112752619865163_6989038141470408704_n.jpg?_nc_cat=102&_nc_ht=scontent.fblr9-1.fna&oh=787b839ac3ef00a8e00139658d1d3ed4&oe=5CE51A7C)
 
-            The Functions are                                                                              
-
+      The Functions are
+                                                                              
 1  Pattern selection
 * accepting
 * validating
@@ -31,5 +31,7 @@ Si no:|Inputs|Outputs
 3  Display
 * Error display
 * Completion Display
+![FUNCTION TREE](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52426796_112758153197943_3711554013846568960_n.jpg?_nc_cat=108&_nc_ht=scontent.fblr9-1.fna&oh=faa2dccc10b73734f799449f9a885d94&oe=5CEB3CF9)
 
-![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52426796_112758153197943_3711554013846568960_n.jpg?_nc_cat=108&_nc_ht=scontent.fblr9-1.fna&oh=faa2dccc10b73734f799449f9a885d94&oe=5CEB3CF9)
+    GLASS BOX REPRESENTATION OF FUNCTIONS 
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52678100_112758423197916_1410629197453328384_n.jpg?_nc_cat=106&_nc_ht=scontent.fblr9-1.fna&oh=fd85061b8646c180a97b9fbe0d9a965f&oe=5D269459) 
