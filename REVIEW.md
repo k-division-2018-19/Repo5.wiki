@@ -10,4 +10,26 @@ Our objective make castle building robo with considering the constraints it shou
        BLACK BOX MODEL
 Si no:|Inputs|Outputs
 -|-|-
-1.
+1
+
+
+
+
+
+
+
+
+
+   The Functions are
+1 Pattern selection
+* accepting
+* validating
+* dimensional input
+2 Pick and Place
+* Pick
+* Rotate 
+* place
+
+3. Display
+* Error display
+* Completion Display
