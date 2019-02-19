@@ -14,8 +14,9 @@ Si no:|Inputs|Outputs
 2|Material(Amount)|Material(desired product)
 3|Data(product code)|Data(display)
 
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52536836_112752619865163_6989038141470408704_n.jpg?_nc_cat=102&_nc_ht=scontent.fblr9-1.fna&oh=787b839ac3ef00a8e00139658d1d3ed4&oe=5CE51A7C)
 
-   The Functions are                                                                              
+            The Functions are                                                                              
 
 1  Pattern selection
 * accepting
@@ -30,3 +31,5 @@ Si no:|Inputs|Outputs
 3  Display
 * Error display
 * Completion Display
+
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52426796_112758153197943_3711554013846568960_n.jpg?_nc_cat=108&_nc_ht=scontent.fblr9-1.fna&oh=faa2dccc10b73734f799449f9a885d94&oe=5CEB3CF9)
