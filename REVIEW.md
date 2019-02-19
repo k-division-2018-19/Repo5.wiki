@@ -31,7 +31,17 @@ Si no:|Inputs|Outputs
 3  Display
 * Error display
 * Completion Display
+
 ![FUNCTION TREE](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52426796_112758153197943_3711554013846568960_n.jpg?_nc_cat=108&_nc_ht=scontent.fblr9-1.fna&oh=faa2dccc10b73734f799449f9a885d94&oe=5CEB3CF9)
 
     GLASS BOX REPRESENTATION OF FUNCTIONS 
 ![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52678100_112758423197916_1410629197453328384_n.jpg?_nc_cat=106&_nc_ht=scontent.fblr9-1.fna&oh=fd85061b8646c180a97b9fbe0d9a965f&oe=5D269459) 
+
+
+   Morphological chart by exploring the other alternative means of achieving functions
+
+Function|Mean 1|Mean 2|Mean 3|Mean 4
+-|-|-|-|-
+Pattern selection|Straight| "L" Shape|circular| "U"Shape
+Pick and Place|vaccum|hooks|clamps|Hand like structure
+Display|digital|signal|alaram|light
