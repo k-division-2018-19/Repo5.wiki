@@ -1,6 +1,6 @@
  PROBLEM DEFINITION
  
-Our objective make castle building robo which can pick a cardboard block of seize(5x5x5) and can place in a pattern to build desired pattern up to three store,  with considering the constraints it should not cross the budget Rs.4000\- and it should work for at least 3 hours and the castle building robo should not weight more than 5kg and the cardboard block should not weight more than 150gm. 
+Our objective make castle building robo which can pick a cardboard block of size(5x5x5) and can place in a pattern to build desired pattern up to three store,  with considering the constraints it should not cross the budget Rs.4000\- and it should work for at least 3 hours and the castle building robo should not weight more than 5kg and the cardboard block should not weight more than 150gm. 
        The main functions offered by the castle building robo
 * It can rotate in 360
 * It can build up to 3 stores
