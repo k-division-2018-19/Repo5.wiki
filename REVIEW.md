@@ -1,6 +1,6 @@
 #  PROBLEM DEFINITION
  
-Our objective make castle building robo which can pick a cardboard block of size(5x5x5 cm) and can place to build desired pattern up to three stores and the height of the wall becomes(15 cm),  with considering the constraints it should not cross the budget Rs.4000\- and it should work for at least 3 hours and the castle building robo should not weight more than 5kg and the cardboard block should not weight more than 150gm. 
+Our objective make castle building robo which can pick a cardboard block of size(4x4x4 cm) and can place to build desired pattern up to three stores and the height of the wall becomes(15 cm),  with considering the constraints it should not cross the budget Rs.4000\- and it should work for at least 3 hours and the castle building robo should not weight more than 5kg and the cardboard block should not weight more than 150gm. 
        ## The main functions offered by the castle building robo
 * It can rotate in 360 degree
 * It can build up to 3 stores
@@ -45,3 +45,22 @@ Function|Mean 1|Mean 2|Mean 3|Mean 4
 Pattern selection|Straight| "L" Shape|circular| "U"Shape
 Pick and Place|vaccum|hooks|clamps|Hand like structure
 Display|digital|signal|alaram|light
+
+                ##  THE CONCEPTS ARE
+IDEA 1
+
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52590207_113515819788843_895356520638709760_n.jpg?_nc_cat=102&_nc_ht=scontent.fblr9-1.fna&oh=c5c92c4a304d523750356e5df3f86111&oe=5CEC721D)
+
+
+IDEA 2
+
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52353276_113515779788847_8293445784012062720_n.jpg?_nc_cat=100&_nc_ht=scontent.fblr9-1.fna&oh=24b3580f251e3cb9f9b1e59c3265b607&oe=5CE66F39)
+
+IDEA 3
+
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52654513_113515846455507_7167436024790908928_n.jpg?_nc_cat=108&_nc_ht=scontent.fblr9-1.fna&oh=fd0e4e3f733223d318967f54aa8aae05&oe=5CE1922C)
+
+IDEA 4
+
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52113358_112776659862759_1613700147470925824_n.jpg?_nc_cat=109&_nc_ht=scontent.fblr9-1.fna&oh=823e7e67d3a6275d0df5dc859a65b84f&oe=5CDD0C0B)
+
