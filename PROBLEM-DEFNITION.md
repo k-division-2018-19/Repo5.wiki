@@ -15,7 +15,7 @@ sl no:|Questions|Answers|This Question helps the designer
 4|Stability of the robo|it should be stable|
 5|is it user friendly or not?|yes it is user friendly|
 1|what is the maximum weight the machine can weigh and maximum weight of block?|it can weigh upto 5 kg and block up to 150 gm|
-2|what should be the dimensions of machine and block ?|machines dimensions are 30cmX30cmX30cm,block dimensions are 5X5X5 cm| constraints
+2|what should be the dimensions of machine and block ?|machines dimensions are 30cmX30cmX30cm,block dimensions are 4x4x4 cm| constraints
 3|what should be the maximum cost of machine?|it should not exceed Rs. 4000.00|
 4|How many hours should it work in one charge?|it should work minimum of 3 hrs|
 1|what are the additional features?|it can rotate 360 degree| 
@@ -75,7 +75,7 @@ castle and is portable and it is user friendly.
 1.	The size of the robot should be around 30X30X30 cm.
 2.	The machine should weight around 5kg and the block should weight around 150gm.
 3.	The cost of the  robot should be around 4000 Rupees.
-4.      The dimensions of the block 5X5X5 cm
+4.      The dimensions of the block 4x4x4 cm
 5.      The patterns that can built by the robo are 'L'shape.straight line
 
                            PROBLEM VERSION 1.2
