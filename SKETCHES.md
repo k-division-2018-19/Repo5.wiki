@@ -1,12 +1,12 @@
 IDEA 1
-![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52956331_112844599855965_3538766152383594496_n.jpg?_nc_cat=108&_nc_ht=scontent.fblr9-1.fna&oh=1a30e9a36ff45858d6726a81c04a2d03&oe=5CEBC2A9)
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52590207_113515819788843_895356520638709760_n.jpg?_nc_cat=102&_nc_ht=scontent.fblr9-1.fna&oh=c5c92c4a304d523750356e5df3f86111&oe=5CEC721D)
 
 
 IDEA 2
-![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52113358_112776659862759_1613700147470925824_n.jpg?_nc_cat=109&_nc_ht=scontent.fblr9-1.fna&oh=823e7e67d3a6275d0df5dc859a65b84f&oe=5CDD0C0B)
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52353276_113515779788847_8293445784012062720_n.jpg?_nc_cat=100&_nc_ht=scontent.fblr9-1.fna&oh=24b3580f251e3cb9f9b1e59c3265b607&oe=5CE66F39)
 
 IDEA 3
-![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52509221_112775159862909_9048220654888812544_n.jpg?_nc_cat=111&_nc_ht=scontent.fblr9-1.fna&oh=443710dab60dfbf75f049c5cbbae1cf8&oe=5D21C593)
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52654513_113515846455507_7167436024790908928_n.jpg?_nc_cat=108&_nc_ht=scontent.fblr9-1.fna&oh=fd0e4e3f733223d318967f54aa8aae05&oe=5CE1922C)
 
 IDEA 4
-![](https://www.machinedesign.com/sites/machinedesign.com/files/uploads/2016/10/12/1216_MD_DiffBetw_Robots_F5.gif)
+![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52113358_112776659862759_1613700147470925824_n.jpg?_nc_cat=109&_nc_ht=scontent.fblr9-1.fna&oh=823e7e67d3a6275d0df5dc859a65b84f&oe=5CDD0C0B)
