@@ -28,7 +28,7 @@ Cost efficient|4
                              PUGH Chart
 Si no|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|-
-1|Stable|
+1|Stable|||Datum||
 2|Precision|
 3|Portability|
 4|User friendly|
