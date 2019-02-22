@@ -29,14 +29,13 @@ Cost efficient|4
 Si no|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|-
 1|Stable|||Datum||
-2|Precision|
-3|Portability|
-4|User friendly|
-5|Cost efficient|
-6|Cost|
-7|+ Score|
-8|- Score|
-9|Total|
+2|Precision|||Datum||
+3|Portability|||Datum||
+4|User friendly|||Datum||
+5|Cost efficient|||Datum||
+6|+ Score|||||
+7|- Score|||||
+8|Total|||||
 
 
  
