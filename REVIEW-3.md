@@ -55,17 +55,17 @@ Design Idea No |Objective|Score given|Justification
 ||User friendly|-10|as it's precision is less than the datum hence it is not user friendly 
 ||Cost efficient|0|since both involves in almost similar mechanism and similar parts the cost is almost same
 |||||
-||stable|0| 
-||Precision|0|
-3|Portability|0|
-||User friendly|0|
-||Cost efficient|0|
+||stable|D| 
+||Precision|D|
+3|Portability|D|
+||User friendly|D|
+||Cost efficient|D|
 ||||
-||stable|-8|
-||Precision|7|
-4|Portability|-6|
-||User friendly|5|
-||Cost efficient|4|
+||stable|-8|It is mainly supported at one point due to which it becomes very difficult to maintain the stability of the bot. 
+||Precision|7|due to many different joints are present the precision become greater.  
+4|Portability|-6|As it is less stable than the datum and its heavier  
+||User friendly|5|as it involves many joints and 
+||Cost efficient|4|since it involves many joints and it is a bit costlier than others. 
 
 
  
