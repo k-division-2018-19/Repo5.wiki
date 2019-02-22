@@ -70,33 +70,45 @@ Design Idea No |Objective|Score given|Justification
 # Selected design
 ![](https://camo.githubusercontent.com/11947d75afa7a2393e9ff147b5bbc017f46965bb/68747470733a2f2f73636f6e74656e742e66626c72392d312e666e612e666263646e2e6e65742f762f74312e302d392f35323539303230375f3131333531353831393738383834335f3839353335363532303633383730393736305f6e2e6a70673f5f6e635f6361743d313032265f6e635f68743d73636f6e74656e742e66626c72392d312e666e61266f683d6335633932633461333034643532333735303335366535646633663836313131266f653d3543454337323144)
 
-# List of subsystems 
+# List of subsystems
+ 
 Sr. No.|Sub System
 -|-
 1|Input
-2|Pick and place the block
+2|processing
 3|Display (error or completion)
 
 ## system interaction table
  # system 1
-|subsystem 2|subsystem 3
+
+||Subsystem 2|subsystem 3
 -|-|-
 energy interaction|No|No
 data interaction| Yes|Yes
 Material interaction |No|No
+
+# JUSTIFICATION
+system one activates both the other subsystems. According to the input the bot starts the operation.      
 
  # system 2
-|subsystem 1|subsystem 3
+
+||subsystem 1|subsystem 3|
 -|-|-
-energy interaction|No|No
+energy interaction|No|Yes
 data interaction| Yes|Yes
 Material interaction |No|No
 
+# JUSTIFICATION
+system two passes the energy to the third system and even after the process is completed it even sends the completion alert.
  # system 3
-|subsystem 1|subsystem 2
+
+||subsystem 1|subsystem 2
 -|-|-
-energy interaction|No|No
-data interaction| Yes|Yes
-Material interaction |No|No
+energy interaction|No|Yes
+data interaction|Yes|Yes
+Material interaction|No|Yes
+
+# JUSTIFICATION
+system three is 
 
  
