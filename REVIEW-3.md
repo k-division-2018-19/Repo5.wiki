@@ -85,8 +85,18 @@ energy interaction|No|No
 data interaction| Yes|Yes
 Material interaction |No|No
 
+ # system 2
+|subsystem 1|subsystem 3
+-|-|-
+energy interaction|No|No
+data interaction| Yes|Yes
+Material interaction |No|No
 
-
-
+ # system 3
+|subsystem 1|subsystem 2
+-|-|-
+energy interaction|No|No
+data interaction| Yes|Yes
+Material interaction |No|No
 
  
