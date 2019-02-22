@@ -67,8 +67,8 @@ Design Idea No |Objective|Score given|Justification
 ||User friendly|5|as it involves many joints and motors it needs a trained person to operate it  
 ||Cost efficient|4|since it involves many joints and it is a bit costlier than others. 
        
-
-                                    Selected design
+# Selected design
+![](https://camo.githubusercontent.com/11947d75afa7a2393e9ff147b5bbc017f46965bb/68747470733a2f2f73636f6e74656e742e66626c72392d312e666e612e666263646e2e6e65742f762f74312e302d392f35323539303230375f3131333531353831393738383834335f3839353335363532303633383730393736305f6e2e6a70673f5f6e635f6361743d313032265f6e635f68743d73636f6e74656e742e66626c72392d312e666e61266f683d6335633932633461333034643532333735303335366535646633663836313131266f653d3543454337323144)
 
 # List of subsystems 
 Sr. No.|Sub System
@@ -76,6 +76,14 @@ Sr. No.|Sub System
 1|Input
 2|Pick and place the block
 3|Display (error or completion)
+
+## system interaction table
+ # system 1
+|subsystem 2|subsystem 3
+-|-|-
+energy interaction|No|No
+data interaction| Yes|Yes
+Material interaction |No|No
 
 
 
