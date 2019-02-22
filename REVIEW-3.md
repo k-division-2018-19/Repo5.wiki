@@ -64,8 +64,11 @@ Design Idea No |Objective|Score given|Justification
 ||stable|-8|It is mainly supported at one point due to which it becomes very difficult to maintain the stability of the bot. 
 ||Precision|7|due to many different joints are present the precision become greater.  
 4|Portability|-6|As it is less stable than the datum and its heavier  
-||User friendly|5|as it involves many joints and 
+||User friendly|5|as it involves many joints and motors it needs a trained person to operate it  
 ||Cost efficient|4|since it involves many joints and it is a bit costlier than others. 
+Selected design 
+
+
 
 
  
