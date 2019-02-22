@@ -44,16 +44,28 @@ JUSTIFICATIONS:
 Design Idea No |Objective|Score given|Justification
 -|-|-|-
 ||stable|8|It is light weight and includes in simple sliding mechanism hence it slightly more stable than datum
-||Precision|14|since it can move both vertical and horizontal direction indpendentally with two different actuators  
+||Precision|14|since it can move both vertical and horizontal direction independently with two different actuators  
 1|Portability|6|Since it is light weight it can be carried form one place to another easily
 ||User friendly|5|Hence it is easy to control the device it is slightly more user friendly than datum
 ||Cost efficient|8|As it involves sliding mechanism and other simple mechanism hence it is more cost efficient than datum
 ||||
-||stable||
-||Precision||
-1|Portability||
-||User friendly||
-||Cost efficient||
+||stable|8|As it involves link mechanism and it involves a fixed frame hence it is slightly stable than datum 
+||Precision|-7|it can't move vertically and horizontally compared to datum  
+|2|Portability|0|The portability of both is almost same
+||User friendly|-10|as it's precision is less than the datum hence it is not user friendly 
+||Cost efficient|0|since both involves in almost similar mechanism and similar parts the cost is almost same
+|||||
+||stable|0| 
+||Precision|0|
+3|Portability|0|
+||User friendly|0|
+||Cost efficient|0|
+||||
+||stable|-8|
+||Precision|7|
+4|Portability|-6|
+||User friendly|5|
+||Cost efficient|4|
 
 
  
