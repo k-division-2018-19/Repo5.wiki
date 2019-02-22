@@ -28,14 +28,32 @@ Cost efficient|4
                              PUGH Chart
 Si no|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|-
-1|Stable|||Datum||
-2|Precision|||Datum||
-3|Portability|||Datum||
-4|User friendly|||Datum||
-5|Cost efficient|||Datum||
-6|+ Score|||||
-7|- Score|||||
-8|Total|||||
+1|Stable|8|+|+|Datum|-|
+2|Precision|7|++|-|Datum|+|
+3|Portability|6|+|0|Datum|-|
+4|User friendly|5|+|--|Datum|+|
+5|Cost efficient|4|++|0|Datum|+|
+6|+ Score||28|8|0|16
+7|- Score||0|17|0|14
+8|Total||+28|-9|0|+2
+
+The Best Concept selected is-> Design Idea 1
+***
+JUSTIFICATIONS:
+                                                                                                                  
+Design Idea No |Objective|Score given|Justification
+-|-|-|-
+||stable|8|It is light weight and includes in simple sliding mechanism hence it slightly more stable than datum
+||Precision|14|since it can move both vertical and horizontal direction indpendentally with two different actuators  
+1|Portability|6|Since it is light weight it can be carried form one place to another easily
+||User friendly|5|Hence it is easy to control the device it is slightly more user friendly than datum
+||Cost efficient|8|As it involves sliding mechanism and other simple mechanism hence it is more cost efficient than datum
+||||
+||stable||
+||Precision||
+1|Portability||
+||User friendly||
+||Cost efficient||
 
 
  
