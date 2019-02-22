@@ -66,7 +66,17 @@ Design Idea No |Objective|Score given|Justification
 4|Portability|-6|As it is less stable than the datum and its heavier  
 ||User friendly|5|as it involves many joints and motors it needs a trained person to operate it  
 ||Cost efficient|4|since it involves many joints and it is a bit costlier than others. 
-Selected design 
+       
+
+                                    Selected design
+
+# List of subsystems 
+Sr. No.|Sub System
+-|-
+1|Input
+2|Pick and place the block
+3|Display (error or completion)
+
 
 
 
