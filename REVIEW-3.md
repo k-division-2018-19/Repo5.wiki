@@ -109,6 +109,6 @@ data interaction|Yes|Yes
 Material interaction|No|Yes
 
 # JUSTIFICATION
-system three is 
+system three is completely  dependent on second subsystem where as it is dependent for only data on first subsystem   
 
  
