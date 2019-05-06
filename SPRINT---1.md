@@ -1,9 +1,13 @@
 ## SUBSYSTEM NAME: CONTROLLING UNIT
 
 ## FABRICATION PLAN:
-                   Since controlling unit doesn't involve any physical implementation so no fabrication is required for the 
-subsystem in sprint 1 but we need to write the code to control the bot and we made a model which worked on bluetooth so we built an app and we arranged buttons for certain functions to be performed by the bot.
+                  
+ Since controlling unit doesn't involve any physical implementation so no fabrication is required for the subsystem in 
+sprint-1 but we need to write the code to control the bot and we made a model which worked on bluetooth so we built an app 
+and we arranged buttons for certain functions to be performed by the bot.
 
+## Interaction aspect details
+ 
 ### system controlling program
 
 
@@ -39,13 +43,15 @@ void setup() {//setup run once//
 void loop() {//loop runs forever//
 
 
-  if(data=='1')
+ 
+ if(data=='1')
       {
     digitalWrite(8,LOW);
     digitalWrite(9,HIGH);
     digitalWrite(10,HIGH);
     digitalWrite(11,LOW);
       }
+
       else if(data=='2')
       {
     digitalWrite(8,HIGH);
@@ -67,11 +73,13 @@ void loop() {//loop runs forever//
     digitalWrite(10,HIGH);
     digitalWrite(11,LOW);
       }
-   else if(data=='5')
+  
+ else if(data=='5')
    {
   digitalWrite(6,HIGH);
   digitalWrite(7, LOW);
    }
+
     else if(data=='6')
     {
   digitalWrite(6, LOW);
@@ -124,8 +132,19 @@ pos=pos-20;
 
   digitalWrite(12,HIGH);
   digitalWrite(13,HIGH);
-
-
-   
+  
   }
+
 }
+ 
+## Bluetooth App Building
+
+
+
+
+## View of the finally built app
+
+
+
+
+
