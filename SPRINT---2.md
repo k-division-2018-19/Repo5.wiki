@@ -14,5 +14,6 @@ Now we have to make the up and down movement for the hand which is done by conne
 
 At last we have to make the gripper to hold the boxes so we used the acrylic sheets to make the gripper and we cut the acrylic sheets in the form by laser cutter. 
 
-## Interaction aspect details
+## Project images
+
  
