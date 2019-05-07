@@ -22,10 +22,10 @@
 
 ## SPRINT-2: PICK AND PLACE
 
-## Circuit
+## CIRCUIT DIAGRAM
 
 
-## Flow chart
+## FLOW CHART
 
 
 
