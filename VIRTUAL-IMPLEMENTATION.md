@@ -14,8 +14,8 @@
 | 2.|3mm Bolt(16mm)|20|
 | 3.|motor clamp|4|
 | 4.|3mm washers|20|
-| 5.||----|
-| 6.|----|----|
+| 5.|Foam sheet 4mm|20cmx20cm|
+
 
 
 
