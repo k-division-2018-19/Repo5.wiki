@@ -1,6 +1,6 @@
 ## SPRINT-1: CONTROLLING UNIT
 ## CIRCUIT DIAGRAM
-
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/60006719_138586393948452_4417001352832483328_n.jpg?_nc_cat=105&_nc_ht=scontent.fixe1-1.fna&oh=8c10353085522076717f9a7b37859c1a&oe=5D6E9DF7)
 
 ## FLOW CHART
 ![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59996353_138583187282106_1381635522505474048_n.jpg?_nc_cat=111&_nc_ht=scontent.fixe1-1.fna&oh=90242458669932cbaae7e614e3a8fa55&oe=5D607EE8)
@@ -20,7 +20,7 @@
 ## SPRINT-2: PICK AND PLACE
 
 ## CIRCUIT DIAGRAM
-
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59835791_138586403948451_1472093052792209408_o.jpg?_nc_cat=104&_nc_ht=scontent.fixe1-1.fna&oh=35219cb17aad55c5e292cbdc0ba2669e&oe=5D5FB5A0)
 
 ## FLOW CHART
 ![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59972983_138583213948770_3430733401173262336_n.jpg?_nc_cat=103&_nc_ht=scontent.fixe1-1.fna&oh=0935d28dec4aa379988e2237461baa31&oe=5D71DB8C)
