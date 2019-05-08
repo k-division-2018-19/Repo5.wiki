@@ -18,7 +18,12 @@
 | 3.|motor clamp|4|
 | 4.|3mm washers|20|
 | 5.|Foam sheet 4mm|20cmx20cm|
-
+| 6.|Aluminium angle(5)|25cm|
+| 7.|Aluminium angle(4)|20cm|
+| 8.|Acrylic sheet cutting of gripper(4mm)|10cmx10cm|
+| 9.|Aluminium hallow pipe|10cm|
+| 10.|Motor clamp|1|
+| 11.|L(1/2) clamp|6|
 
 
 ## Images of complete model
