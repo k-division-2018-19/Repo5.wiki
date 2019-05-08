@@ -20,7 +20,7 @@
 ## SPRINT-2: PICK AND PLACE
 
 ## CIRCUIT DIAGRAM
-![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59835791_138586403948451_1472093052792209408_o.jpg?_nc_cat=104&_nc_ht=scontent.fixe1-1.fna&oh=35219cb17aad55c5e292cbdc0ba2669e&oe=5D5FB5A0)
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59645485_138587873948304_3304223232504102912_o.jpg?_nc_cat=100&_nc_ht=scontent.fixe1-1.fna&oh=1e0987ccffec13cb8e16f67b15009af9&oe=5D67128F)
 
 ## FLOW CHART
 ![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59972983_138583213948770_3430733401173262336_n.jpg?_nc_cat=103&_nc_ht=scontent.fixe1-1.fna&oh=0935d28dec4aa379988e2237461baa31&oe=5D71DB8C)
