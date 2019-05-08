@@ -3,11 +3,8 @@
 
 
 ## FLOW CHART
-![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59828516_138578943949197_6123253501456809984_o.jpg?_nc_cat=110&_nc_ht=scontent.fixe1-1.fna&oh=a8103a3a520159651fb61fd61422d6bf&oe=5D67B166)
-
-![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/60238200_138578933949198_5794947343811870720_o.jpg?_nc_cat=101&_nc_ht=scontent.fixe1-1.fna&oh=c5c20413063dd5ded7e65678f24c5c65&oe=5D5DD473)
-
-
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59996353_138583187282106_1381635522505474048_n.jpg?_nc_cat=111&_nc_ht=scontent.fixe1-1.fna&oh=90242458669932cbaae7e614e3a8fa55&oe=5D607EE8)
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59836158_138583177282107_3653062825632333824_n.jpg?_nc_cat=110&_nc_ht=scontent.fixe1-1.fna&oh=b3cd15148c2964a229e0f65fce651f5e&oe=5D2C6804)
 | Sl.No | Material | Quantity |
 |-------|----------|----------|
 | 1.|Foam sheet(8mm)|25cmx20cm|
@@ -26,10 +23,9 @@
 
 
 ## FLOW CHART
-![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59812527_138578963949195_2450498212117610496_o.jpg?_nc_cat=104&_nc_ht=scontent.fixe1-1.fna&oh=a5b311f82d9e5eb1effb42c786a97da5&oe=5D62791E)
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59972983_138583213948770_3430733401173262336_n.jpg?_nc_cat=103&_nc_ht=scontent.fixe1-1.fna&oh=0935d28dec4aa379988e2237461baa31&oe=5D71DB8C)
 
-![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59991379_138578927282532_7901857080011653120_o.jpg?_nc_cat=106&_nc_ht=scontent.fixe1-1.fna&oh=629875e243964409a5c222e79420f001&oe=5D72C104)
-
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59709705_138583190615439_2995464849707761664_n.jpg?_nc_cat=108&_nc_ht=scontent.fixe1-1.fna&oh=ffd790549bd7a373d8df6c68de02d6bd&oe=5D5E44AB)
 ## BOM
 
 
