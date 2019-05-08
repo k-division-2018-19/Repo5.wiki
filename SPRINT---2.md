@@ -14,6 +14,16 @@ Now we have to make the up and down movement for the hand which is done by conne
 
 At last we have to make the gripper to hold the boxes so we used the acrylic sheets to make the gripper and we cut the acrylic sheets in the form by laser cutter. 
 
-## Project images
+## Interacting Aspects
+We are interacting with the model using bluetooth by giving the commands through the app
 
+## Project images
+Rack and pinion mechanism
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59806743_138569763950115_2646560544307281920_o.jpg?_nc_cat=111&_nc_ht=scontent.fixe1-1.fna&oh=2858fc4a0b2f8ba6f17d68dafc1783ea&oe=5D67A7F7)
+
+Gripper
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/60133584_138569670616791_3166688333757677568_o.jpg?_nc_cat=104&_nc_ht=scontent.fixe1-1.fna&oh=143d07a70d077367212cb161dbdf8158&oe=5D68F07D)
+
+            Complete Model
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59680205_138569607283464_3937752112917643264_n.jpg?_nc_cat=110&_nc_ht=scontent.fixe1-1.fna&oh=5f934c71f9cee5f6e0b07318100a94ff&oe=5D2AB12A)
  
