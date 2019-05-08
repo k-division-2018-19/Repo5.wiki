@@ -17,20 +17,16 @@ Si no:|Inputs|Outputs
 ![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52120199_112782323195526_2031155781637767168_o.jpg?_nc_cat=106&_nc_ht=scontent.fblr9-1.fna&oh=9eb376346ad8c9f6929807c92a7443b6&oe=5CE2354A)
 
       ## The Functions are
-                                                                              
-1  Pattern selection
-* accepting
-* validating
-* dimensional input
-
+ 
+1 motion of bot
+* moving to & fro  
+* turning right and left
+*                                                                               
 2  Pick and Place
 * Pick
 * Rotate 
 * place
 
-3  Display
-* Error display
-* Completion Display
 
 ![](https://scontent.fblr9-1.fna.fbcdn.net/v/t1.0-9/52130022_112796446527447_401553187040919552_o.jpg?_nc_cat=111&_nc_ht=scontent.fblr9-1.fna&oh=cb9457a7900d5318b7f248094a336ce7&oe=5CE620F8)
 
