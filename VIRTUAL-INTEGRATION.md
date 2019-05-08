@@ -8,6 +8,9 @@
 
 ![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59709705_138583190615439_2995464849707761664_n.jpg?_nc_cat=108&_nc_ht=scontent.fixe1-1.fna&oh=ffd790549bd7a373d8df6c68de02d6bd&oe=5D5E44AB)
 ## CIRCUIT DIAGRAM
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/60006719_138586393948452_4417001352832483328_n.jpg?_nc_cat=105&_nc_ht=scontent.fixe1-1.fna&oh=8c10353085522076717f9a7b37859c1a&oe=5D6E9DF7)
+
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59768628_138586953948396_9221056834733867008_o.jpg?_nc_cat=106&_nc_ht=scontent.fixe1-1.fna&oh=8b253f1781819cd903f70897c9e69723&oe=5D29818E)
 
 ## BILL OF MATERIALS
 
