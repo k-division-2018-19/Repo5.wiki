@@ -1,8 +1,12 @@
 # ASSEMBLY OF ENTIRE SUBSYSTEMS:
 ## TOTAL FLOW CHART
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59996353_138583187282106_1381635522505474048_n.jpg?_nc_cat=111&_nc_ht=scontent.fixe1-1.fna&oh=90242458669932cbaae7e614e3a8fa55&oe=5D607EE8)
 
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59836158_138583177282107_3653062825632333824_n.jpg?_nc_cat=110&_nc_ht=scontent.fixe1-1.fna&oh=b3cd15148c2964a229e0f65fce651f5e&oe=5D2C6804)
 
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59972983_138583213948770_3430733401173262336_n.jpg?_nc_cat=103&_nc_ht=scontent.fixe1-1.fna&oh=0935d28dec4aa379988e2237461baa31&oe=5D71DB8C)
 
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59709705_138583190615439_2995464849707761664_n.jpg?_nc_cat=108&_nc_ht=scontent.fixe1-1.fna&oh=ffd790549bd7a373d8df6c68de02d6bd&oe=5D5E44AB)
 ## CIRCUIT DIAGRAM
 
 ## BILL OF MATERIALS
