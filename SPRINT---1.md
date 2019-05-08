@@ -139,12 +139,12 @@ pos=pos-20;
                                                                                                                          
 ## Bluetooth App Building
 
-
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59690952_138569507283474_7320983523689496576_o.jpg?_nc_cat=105&_nc_ht=scontent.fixe1-1.fna&oh=1e70c7e102f6cef5fdf12276b6e5531c&oe=5D5DF8C4)
 
 
 ## View of the finally built app
 
-
+![](https://scontent.fixe1-1.fna.fbcdn.net/v/t1.0-9/59620825_138569393950152_135883698569478144_n.jpg?_nc_cat=105&_nc_ht=scontent.fixe1-1.fna&oh=f138e103819d8ee9be5b6cbe2d8d8df7&oe=5D2B2965)
 
 
 
