@@ -36,9 +36,9 @@
 
 | Sl.No | Material | Quantity |
 |-------|----------|----------|
-| 1.|----|---|
-| 2.|---|---|
-| 3.|----|----|
-| 4.|----|----|
-| 5.|----|----|
-| 6.|----|----|
+| 1.|Aluminium angle(5)|25cm|
+| 2.|Aluminium angle(4)|20cm|
+| 3.|Acrylic sheet cutting of gripper(4mm)|10cmx10cm|
+| 4.|Aluminium hallow pipe|10cm|
+| 5.|Motor clamp|1|
+| 6.|L(1/2) clamp|6|
