@@ -75,8 +75,8 @@ Design Idea No |Objective|Score given|Justification
 Sr. No.|Sub System
 -|-
 1|Input
-2|processing
-3|Display (error or completion)
+2|moving,picking and placing
+
 
 ## system interaction table
  # system 1
